@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "desiderius-erasmus",
+  "slug": "desiderius-erasmus",
+  "short_slug": "erasmus",
+  "bot_name": "Desiderius Erasmus",
+  "thoth_card": "2 of Swords · Peace",
+  "slot": "51",
+  "librarian_rank": 13,
+  "repo": "drewarrowood/desiderius-erasmus",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 4455565,
+    "sha256": "9bd1bf28a1beb8eedb82f000231a5671e0f8dd595d060425d80c953cf1384e61",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "45052bbb172349508e1bfa534625d90541477c989bc9b5bffcb561e47f86e8fc",
+    "WRITINGS.md": "929e81a82844e5c458b343b51daa98d9186a35d698ca35c74b4cf0d5895cd9ca",
+    "library/INDEX.json": "b468e904e85ea0b4b000594fa9de26743ea89074f28443e00d022b32908d1431",
+    "portrait/SOURCE.txt": "86a38cd819b92c977672ecba21397e927a5542215967df45072a18836a6b4b6e",
+    "portrait/avatar.gif": "9bd1bf28a1beb8eedb82f000231a5671e0f8dd595d060425d80c953cf1384e61",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "4b5b792995b564639c82cb8ed652e1c71ac79653568e4cf2ba2dba79324cec2b"
+  }
+}

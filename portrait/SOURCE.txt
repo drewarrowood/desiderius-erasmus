@@ -1,0 +1,7 @@
+Persona: Desiderius Erasmus
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 4455565
+SHA-256: 9bd1bf28a1beb8eedb82f000231a5671e0f8dd595d060425d80c953cf1384e61
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
